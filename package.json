@@ -1,0 +1,19 @@
+{
+  "name": "odoo-calendar-analysis",
+  "version": "1.0.0",
+  "description": "Scripts para análisis de tablas de calendario en Odoo PostgreSQL",
+  "main": "query-availability.js",
+  "scripts": {
+    "query": "node query-availability.js",
+    "analyze": "node analyze-schema.js"
+  },
+  "keywords": ["odoo", "postgresql", "calendar", "analysis"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1"
+  }
+}
+
+
